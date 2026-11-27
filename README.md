@@ -1,6 +1,6 @@
 # 📋 Gerenciador de Tarefas Diárias Inteligente
 
-Este é o meu segundo projeto de portfólio, desenvolvido em **Python** durante a minha graduação em **Engenharia de Software (2026)**. O objetivo principal foi avançar no uso de estruturas de dados e implementar algoritmos de ordenação customizados.
+Este é o meu segundo projeto de portfólio, desenvolvido em **Python** durante meus estudos de programação, em preparação para a graduação em Engenharia de Software. O objetivo principal foi avançar no uso de estruturas de dados e implementar algoritmos de ordenação customizados.
 
 ## 🚀 Funcionalidades
 - **Cadastro Dinâmico com Dicionários:** Armazenamento estruturado associando o nome da tarefa ao seu nível de urgência (`Alta`, `Média`, `Baixa`).
