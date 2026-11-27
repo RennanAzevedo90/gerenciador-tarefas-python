@@ -6,7 +6,7 @@ Este é o meu segundo projeto de portfólio, desenvolvido em **Python** durante 
 - **Cadastro Dinâmico com Dicionários:** Armazenamento estruturado associando o nome da tarefa ao seu nível de urgência (`Alta`, `Média`, `Baixa`).
 - **Listagem Inteligente (Algoritmo de Ordenação por Pesos):** O sistema mapeia pesos matemáticos para as prioridades e organiza a lista deixando o que é mais urgente no topo automaticamente, independente da ordem de inserção.
 - **Conclusão Resiliente:** Permite concluir e remover tarefas da lista com validação de índice em tempo real.
-- **Tratamento de Exceções (`try/except`):** trata entradas inválidas com try/except, sem fechar o programa".
+- **Tratamento de Exceções (`try/except`):** trata entradas inválidas com try/except, sem fechar o programa.
 
 ## 🛠️ Tecnologias Utilizadas
 - **Python 3**
