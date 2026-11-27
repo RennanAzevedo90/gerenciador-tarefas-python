@@ -11,4 +11,4 @@ Este é o meu segundo projeto de portfólio, desenvolvido em **Python** durante 
 ## 🛠️ Tecnologias Utilizadas
 - **Python 3**
 - Dicionários (`dict`) e Listas de coleções (`list`)
-- Conceitos avançados de lógica, controle de fluxo e loops de validação contínuos
+-  Lógica de programação, controle de fluxo e loops de validação
